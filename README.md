@@ -36,7 +36,6 @@ I keep critical digital services reliable. My work sits where observability, inc
 ## Education & Certifications
 
 - B.Sc., Computer Engineering (2026), taught fully in English
-- Cisco Networking Academy: CCNA: Introduction to Networks (2026)
 - Google Project Management Professional Certificate (2024)
 
 ---
